@@ -170,27 +170,15 @@ div.background-text .intro, div.background-text .desc, div.background-text .expa
   border-radius: 999px !important;
 }
 
-#chat-footer .action.px-4 > div {
-  background: transparent !important;
+#chat-footer .action.px-4 .quick-action{
+  --text-4: var(--dora-color-1);
+  --quick-border: transparent;
 }
-
-#chat-footer .action.px-4 > div > div:nth-child(3) {
-  background: var(--dora-bg-solid-2) !important;
+#chat-footer .action.px-4 .quick-action > .quick-action-visual {
+  --neutral-20: var(--dora-bg-solid-2);
+  border: 1px solid var(--dora-border-1) !important;
   backdrop-filter: blur(0px) !important;
   -webkit-backdrop-filter: blur(0px) !important;
-  border: 1px solid var(--dora-border-1) !important;
-  border-radius: 999px !important;
-}
-
-#chat-footer .action.px-4 > div > div:first-child,
-#chat-footer .action.px-4 > div > div:nth-child(2) {
-  background: transparent !important;
-}
-
-#chat-footer .text-xs,
-#chat-footer .icon-persona,
-#chat-footer .text-main {
-  color: var(--dora-color-1) !important;
 }
 
 #chat-footer .form{
