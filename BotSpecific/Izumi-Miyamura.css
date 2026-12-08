@@ -1,0 +1,85 @@
+#p p:nth-child(1)::before {
+    content:"The Secret Side of Your Man";
+    display:block ;
+    color: var(--dora-color-2);
+    width:100%;
+    text-align: center; 
+    font-family: 'Cormorant Garamond', serif; 
+    font-size: 34px; 
+    margin: 8px 0; 
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+#p p:nth-child(14)::after {
+    content:'';
+    background: url('https://cdn.jsdelivr.net/gh/d39340803/Dora-@main/Assets/Izumi-Miyamura/4.webp') no-repeat center;
+    background-size: cover;
+    position: relative ;
+    display: block;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    margin: 30px auto;
+    border-radius: 20px;
+}
+#p p:nth-child(19)::after {
+    content:'';
+    background: url('https://cdn.jsdelivr.net/gh/d39340803/Dora-@main/Assets/Izumi-Miyamura/5.webp') no-repeat center;
+    background-size: cover;
+    position: relative ;
+    display: block;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    margin: 30px auto;
+    border-radius: 20px;
+}
+#p p:nth-child(41)::after {
+    content:'';
+    background: url('https://cdn.jsdelivr.net/gh/d39340803/Dora-@main/Assets/Izumi-Miyamura/6.webp') no-repeat center;
+    background-size: cover;
+    position: relative ;
+    display: block;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    margin: 30px auto;
+    border-radius: 20px;
+}
+
+#c {
+    background: var(--dora-bg-gradient-1);
+    background-size: 200% 200%;
+    animation: gradientShift 8s ease infinite;
+    box-shadow: 0 8px 20px rgba(163, 147, 181, 0.45), 0 0 18px rgba(189, 176, 204, 0.55), 0 0 35px rgba(113, 100, 125, 0.45), 0 0 60px rgba(163, 147, 181, 0.25);
+}
+
+@keyframes gradientShift {
+    0% {
+        background-position: 0% 0%;
+    }
+
+    50% {
+        background-position: 100% 100%;
+    }
+
+    100% {
+        background-position: 0% 0%;
+    }
+}
+
+/* Scrollbar Theme */
+#c::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+#c::-webkit-scrollbar-thumb {
+    background: var(--dora-scroll);
+}
+
+/* Typography Theme */
+#h {
+    color: var(--dora-color-2);
+}
+
+#p {
+    color: var(--dora-color-1);
+}
