@@ -26,6 +26,7 @@
   --dora-border-3: #BDB0CC;
 
   --dora-shadow-1: rgba(33, 31, 42, 0.35);
+  --dora-text-shadow-1: 0 0 5px rgba(37, 32, 48, 0.50), 1px 0 4px rgba(37, 32, 48, 0.40), -1px 0 4px rgba(37, 32, 48, 0.40), 0 1px 4px rgba(37, 32, 48, 0.40), 0 -1px 4px rgba(37, 32, 48, 0.40);
 }
 
 @media screen and (max-width: 599px) and (orientation: landscape) {
