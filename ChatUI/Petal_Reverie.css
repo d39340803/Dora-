@@ -15,9 +15,9 @@
   --dora-bg-solid-2: rgba(50,27,53,0.2);
   --dora-bg-solid-3: #542642;
   --dora-bg-solid-4: rgba(255,130,149,0.15);
-  --dora-bg-solid-5: #74324F;
-  --dora-bg-solid-6: #98445D;
-  --dora-bg-solid-7: #28172F;
+  --dora-bg-solid-5: rgba(255, 255, 255, 0.1);
+  --dora-bg-solid-6: rgba(241, 217, 226, 0.6);
+  --dora-bg-solid-7: #FFF4E9;
 
   --dora-bg-gradient-1: linear-gradient(135deg, #321B35 0%, #74324F 48%, #D95778 100%);
 
@@ -26,7 +26,7 @@
   --dora-border-3: rgba(255,244,233,0.25);
 
   --dora-shadow-1: 0 4px 20px rgba(255,130,149,0.25);
-  --dora-text-shadow-1: 0 0 5px rgba(91, 12, 52, 0.65), 1px 0 5px rgba(91, 12, 52, 0.65), -1px 0 5px rgba(91, 12, 52, 0.65), 0 1px 5px rgba(91, 12, 52, 0.65), 0 -1px 5px rgba(91, 12, 52, 0.65);
+  --dora-text-shadow-1: 0 0 5px rgba(91, 12, 52, 0.5), 1px 0 5px rgba(91, 12, 52, 0.4), -1px 0 5px rgba(91, 12, 52, 0.4), 0 1px 5px rgba(91, 12, 52, 0.4), 0 -1px 5px rgba(91, 12, 52, 0.4);
 }
 
 @media screen and (max-width: 599px) and (orientation: landscape) {
