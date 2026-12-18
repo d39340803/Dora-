@@ -53,6 +53,10 @@
     --dora-bg-img-1: url('https://i.ibb.co/DHr54vbn/4.webp');
   }
 }
+/* Neutalizes default background */
+div.chat-main-bg {
+    background-image: none !important;
+}
 
 /* Background Main App */
 div.chat-container {
@@ -80,12 +84,15 @@ span.icon.iconfont.icon-back1 {
 }
 main .stream .space-x-2 .font-bold, .chat-display .pl-2 .text-xl{
     color: var(--dora-color-1) !important;
+    text-shadow: var(--dora-text-shadow-1);
 }
 main .stream .space-x-2 .text-xs , header .p-1.bg-fill-default\/60 .text-xs, .chat-display .pl-2 .mt-0\.5 {
     color: var(--dora-color-2) !important;
+    text-shadow: var(--dora-text-shadow-1);
 }
 main .stream .space-x-2 .bg-text-secondary {
    --text-3: var(--dora-color-2);
+   text-shadow: var(--dora-text-shadow-1);
 }
 /* Home and Hamburger/Setting Icon */
 a[href="https://www.joyland.ai/"] .justify-center, [data-slot="drawer-trigger"].justify-center{
@@ -93,8 +100,8 @@ a[href="https://www.joyland.ai/"] .justify-center, [data-slot="drawer-trigger"].
   height: 36px !important;
   border-radius: 50% !important;
   background: var(--dora-bg-solid-2) !important;
-  backdrop-filter: blur(4px) !important;
-  -webkit-backdrop-filter: blur(4px) !important;
+  backdrop-filter: blur(0px) !important;
+  -webkit-backdrop-filter: blur(0px) !important;
   border: 1px solid var(--dora-border-1) !important;
   box-shadow: 0 4px 12px var(--dora-shadow-1) !important;
   color: var(--dora-color-1) !important;
@@ -106,8 +113,8 @@ a[href="https://www.joyland.ai/"] .justify-center, [data-slot="drawer-trigger"].
 /*notice*/
 .notice-desc{
   background: var(--dora-bg-solid-2) !important;
-  backdrop-filter: blur(4px) !important;
-  -webkit-backdrop-filter: blur(4px) !important;
+  backdrop-filter: blur(0px) !important;
+  -webkit-backdrop-filter: blur(0px) !important;
   color: var(--dora-color-1) !important;
   border: 1px solid var(--dora-border-1) !important;
 }
@@ -122,6 +129,7 @@ div.background-text .main{
 div.background-text .intro, div.background-text .desc, div.background-text .expand-button svg.collapse-icon {
   color: var(--dora-color-1) !important;
   stroke: var(--dora-color-1) !important;
+  text-shadow: var(--dora-text-shadow-1);
 }
 /* pin, edit, copy, delete */
 .edit-icon-box .common-icon{
@@ -134,12 +142,15 @@ div.background-text .intro, div.background-text .desc, div.background-text .expa
    --fill-assist:transparent;
    background: var(--dora-bg-gradient-1) !important;
    color: var(--dora-color-1) !important;
+   text-shadow: var(--dora-text-shadow-1);
 }
 .robot-text-box .gap-4 .markdown-body, .robot-text-box .gap-4 .gap-2 .text-xs {
    color: var(--dora-color-1) !important;
+   text-shadow: var(--dora-text-shadow-1);
 }
 .robot-text-box .body-text em, .user-text-box .body-text em, .robot-text-box .gap-4 .markdown-body em {
     color: var(--dora-color-2) !important;
+    text-shadow: var(--dora-text-shadow-1);
 }
 /* Changes the time color */
 .body-text .body-text-time{
@@ -173,33 +184,22 @@ div.background-text .intro, div.background-text .desc, div.background-text .expa
 .robot-text-box .rate-container .text-xs {
   background: var(--dora-bg-solid-2) !important;
   color: var(--dora-color-2) !important;
-  backdrop-filter: blur(4px) !important;
-  -webkit-backdrop-filter: blur(4px) !important;
+  backdrop-filter: blur(0px) !important;
+  -webkit-backdrop-filter: blur(0px) !important;
   border: 1px solid var(--dora-border-1) !important;
   border-radius: 999px !important;
 }
-/*Action Pills*/
-#chat-footer .action.px-4 > div {
-  background: transparent !important;
+/* Action Pills border neutralization and text color */
+#chat-footer .action.px-4 .quick-action{
+  --text-4: var(--dora-color-1);
+  --quick-border: transparent;
 }
-/* Target the actual visible pill surface (3rd nested div) */
-#chat-footer .action.px-4 > div > div:nth-child(3) {
-  background: var(--dora-bg-solid-2) !important;
-  backdrop-filter: blur(4px) !important;
-  -webkit-backdrop-filter: blur(4px) !important;
+/* Actual Action pill */
+#chat-footer .action.px-4 .quick-action > .quick-action-visual {
+  --neutral-20: var(--dora-bg-solid-2);
   border: 1px solid var(--dora-border-1) !important;
-  border-radius: 999px !important;
-}
-/* Neutralize Joyland's built-in radial-gradient + secondary blur layers */
-#chat-footer .action.px-4 > div > div:first-child,
-#chat-footer .action.px-4 > div > div:nth-child(2) {
-  background: transparent !important;
-}
-/* Pill text + icons readable */
-#chat-footer .text-xs,
-#chat-footer .icon-persona,
-#chat-footer .text-main {
-  color: var(--dora-color-1) !important;
+  backdrop-filter: blur(0px) !important;
+  -webkit-backdrop-filter: blur(0px) !important;
 }
 /* Suggestion And textarea Outer-Conatainer */
 #chat-footer .form{
@@ -252,9 +252,12 @@ div[data-slot="drawer-content"][role="dialog"]{
   color: var(--dora-color-1) !important;
 }
 /* Selects All 5 Chat Settings */
-[data-slot="drawer-content"] .space-y-3 .bg-fill-light{
+[data-slot="drawer-content"] .space-y-3 :is(.bg-fill-light, button.chat-export-entry){
   background: var(--dora-bg-gradient-1) !important;
   color: var(--dora-color-1) !important;
+}
+[data-slot="drawer-content"] button.chat-export-entry .entry-meta {
+  color: var(--dora-color-2);
 }
 /* Save and Start New Chat Conatainer */
 [role="alertdialog"]{
@@ -280,6 +283,7 @@ div[data-slot="drawer-content"][role="dialog"]{
 [data-slot="alert-dialog-footer"] [data-slot="button"] span{
     color: var(--dora-color-1) !important;
 }
+
 /* Dialogue Regeneration */
 [data-slot="dialog-content"].border{
    background: var(--dora-bg-solid-1) !important;
@@ -313,6 +317,7 @@ div[data-slot="drawer-content"][role="dialog"]{
    border: 1px solid var(--dora-color-2) !important;
    color: var(--dora-color-4) !important;
 }
+
 /* Feedback Container Color and bg */
 [data-slot="drawer-content"]{
    background: var(--dora-bg-solid-1) !important;
@@ -345,6 +350,7 @@ div[data-slot="drawer-content"][role="dialog"]{
 [data-slot="drawer-content"] button:nth-child(1), [data-slot="drawer-content"] button:nth-child(2){
    color: var(--dora-color-4) !important;
 }
+
 /* Desktop Mode */
 /* Icon Triggering pop */
 [data-slot="popover-trigger"] .size-11 {
@@ -352,18 +358,21 @@ div[data-slot="drawer-content"][role="dialog"]{
    color: var(--dora-color-4) !important;
 }
 /* Chat Setting Container */
-div[style*="--reka-popper-"], [data-slot="popover-content"].bg-popover, div[data-slot="popover-content"] > div.p-1{
+div[style*="--reka-popper-"], [data-slot="popover-content"].bg-popover, div[data-slot="popover-content"] > div.p-1, div[data-slot="popover-content"] > div.p-1 > .export-toolbox-content {
    box-shadow:none;
-   border-radius: 6px !important;
+   border-radius: 10px !important;
    background: var(--dora-bg-solid-1) !important;
 }
 /* Selects all 5 Settings */
-[data-slot="popover-content"] div.min-w-56 > div.px-3{
+[data-slot="popover-content"] :is(.export-toolbox-content > div.px-3 ,div.min-w-56 > div.px-3){
    background: var(--dora-bg-gradient-1) !important;
+   border-radius: 10px !important;
    color: var(--dora-color-1) !important;
    margin:5px;
 }
-
+[data-slot="popover-content"] .export-toolbox-content >button.chat-export-entry .entry-meta {
+    color: var(--dora-color-2) !important;
+}
 /*Persona Container*/
 div.flex.items-center.justify-between.relative.z-2, div.relative.z-2 .text-xs, div.persona-get-pro-title, span.pro-text{
     color: var(--dora-color-1) !important;
@@ -389,11 +398,13 @@ div.flex.items-center.justify-between.relative.z-2, div.relative.z-2 .text-xs, d
 }
 .persona-form span{
     color: var(--dora-color-1);
-}    
+}
+
 /* Model Selection */
 [data-slot="dialog-content"] .container .header, [data-slot="dialog-content"] .container .mr-0\.5, [data-slot="dialog-content"] .container .desc{
     color: var(--dora-color-1) !important;
 }
+
 /* sidebar */
 /*sidebar header*/
 .bg-sidebar{
@@ -408,10 +419,11 @@ div.flex.items-center.justify-between.relative.z-2, div.relative.z-2 .text-xs, d
     --text-4: var(--dora-color-1);
     color: var(--dora-color-1) !important;
 }
-[data-slot="sidebar-content"] [data-slot="sidebar-menu-item"] a svg {
+[data-slot="sidebar-content"] [data-slot="sidebar-menu-item"] :is(a, button) svg {
     color: var(--dora-color-4) !important;
+    opacity: 1 !important;
 }
-[data-slot="sidebar-content"] [data-slot="sidebar-menu-item"] a span {
+[data-slot="sidebar-content"] [data-slot="sidebar-menu-item"] :is(a, button) span {
     --text-4: var(--dora-color-1);
     color: var(--dora-color-1) !important;
 }
@@ -427,6 +439,7 @@ div[data-slot="tooltip-content"].bg-primary, div[data-slot="tooltip-content"] sv
     --sidebar-foreground: var(--dora-color-1);
     color: var(--dora-color-1) !important;
 }
+
 /* Comments Sidebar icon */
 main > .flex-1 > .main-container > .right-4 svg {
     color: var(--dora-color-4) !important;
@@ -454,54 +467,80 @@ main > .flex-1 > .main-container > .right-4 svg {
 .right-part .bot-bottom-info .labels .edit-tag > .iconfont {
     color: var(--dora-color-2);
 }
-/* Underline SVG beneath text:Comments */
-.right-part .bg-fill-default a > div.flex > svg path {
-    fill: var(--dora-color-2) !important;
-}
 /* Text:Comments */
-.right-part .bg-fill-default a > div.flex > div.relative.z-10 {
+.right-part .bg-fill-default header.flex > h2.leading-6 {
      color: var(--dora-color-1) !important;
-}
-/* Comment textarea */
-.right-part .bg-fill-default .p-4 > .mb-2 textarea {
-     border-color: var(--dora-border-1) !important;
-     color: var(--dora-color-1) !important;
-}
-.right-part .bg-fill-default .p-4 > .mb-2 textarea::placeholder {
-     color: var(--dora-color-3) !important;
 }
 /* reactions */
-.right-part .bg-fill-default .p-4 > .mb-2 >.flex .border-1, .right-part .bg-fill-default .p-4 > .mb-2 >.flex .cursor-pointer {
-     border-color: var(--dora-border-3) !important;
-     fill: var(--dora-color-2) !important;
+.right-part .bg-fill-default header.flex .shrink-0 .gap-1, .right-part .bg-fill-default header.flex .shrink-0 .gap-1 svg {
+     --text-4: var(--dora-color-2);
      color: var(--dora-color-2) !important;
 }
 /* reactions seperator */
-.right-part .bg-fill-default .p-4 > .mb-2 >.flex .border-1 > .shrink-0 {
+.right-part .bg-fill-default header.flex .shrink-0 .bg-text-secondary\/60 {
+    background: var(--dora-bg-solid-6) !important;
+    --text-3: var(--dora-bg-solid-6);
+}
+/*comments*/
+.right-part .bg-fill-default .review-surface__scroll article .break-words {
+    color: var(--dora-color-1) !important;
+}
+/* Comment mention */
+.right-part .bg-fill-default .review-surface__scroll article .break-words .text-text-secondary{
+    color: var(--dora-color-2) !important;
+    --text-3: var(--dora-color-2);
+}
+/* comment reactions counter, user name, reaction and delete */
+.right-part .bg-fill-default .review-surface__scroll article > .gap-1 :is(.max-w-full > button, .shrink-0) {
+    --text-4: var(--dora-color-2);
+    --text-3: var(--dora-color-2);
+    color: var(--dora-color-2) !important;
+}
+.right-part .review-surface__scroll article button[aria-label="Delete comment"] svg path {
+    stroke: var(--dora-color-2) !important;
+    fill: var(--dora-color-2) !important;
+}
+/* Comment / Interaction field bg */
+.right-part .review-surface .review-composer {
+    --review-surface: var(--dora-bg-solid-1);
+    background: var(--dora-bg-solid-1) !important;
+}
+/* Comment textarea */
+.right-part .review-surface .review-composer .review-field {
+     --text-3: var(--dora-border-1);
+     --text-4: var(--dora-color-1);
+     border-color: var(--dora-border-1) !important;
+     color: var(--dora-color-1) !important;
+}
+.right-part .review-surface .review-composer .review-field textarea::placeholder {
+     color: var(--dora-color-3) !important;
+}
+/* reaction container */
+.right-part .review-surface .review-composer .shrink-0 > .rounded-full {
+    border-color: var(--dora-border-1) !important;
+    --text-3: var(--dora-border-1);
+}
+/* reactions */
+.right-part .review-surface .review-composer .shrink-0 > .h-8 button svg{
+     --text-3: var(--dora-color-2);
+     --text-4: var(--dora-color-2);
+     color: var(--dora-color-2) !important;
+}
+/* reactions seperator */
+.right-part .review-surface .review-composer .shrink-0 [data-orientation="vertical"]{
+     --text-3: var(--dora-bg-solid-6);
      background: var(--dora-bg-solid-6) !important;
 }
 /* post button */
-.right-part .bg-fill-default .p-4 > .mb-2 >.flex button {
+.right-part .review-surface .review-composer .shrink-0 [aria-label="Post"]  {
     background: var(--dora-bg-solid-7) !important;
     color: var(--dora-color-5) !important;
-}
-/*comments*/
-.bg-fill-default .p-4 > div .gap-4 > .flex .break-words {
-    color: var(--dora-color-1) !important;
-}
-/* comment  and reactions counter, user name, reaction and delete */
-.right-part .bg-fill-default .p-4 .gap-4 .total, .right-part .bg-fill-default .p-4 .gap-4 .flex-1 .gap-2 .line-clamp-1, .right-part .bg-fill-default .p-4 .gap-4 .flex-1 .ml-2, .right-part .bg-fill-default .p-4 .gap-4 > .flex-col .ml-2 .cursor-pointer {
-    fill: var(--dora-color-2) !important;
-    color: var(--dora-color-2) !important;
-}
-/* reactions seperator */
-.right-part .bg-fill-default .p-4 > div .gap-4 .total > .shrink-0 {
-    background: var(--dora-bg-solid-6) !important;
 }
 /* Confirmation Box */
 [data-slot="alert-dialog-description"] {
     color: var(--dora-color-1) !important;
 }
+
 /* Settings Container*/
 [data-slot="dialog-content"]{
     --fill-default: var(--dora-bg-solid-1);
@@ -520,6 +559,7 @@ main > .flex-1 > .main-container > .right-4 svg {
     color: var(--dora-color-1) !important;
     --text-2: var(--dora-color-1);
 }
+
 /* Login */
 [data-slot="dialog-content"] .foot-login > .text-xs.text-text-secondary, [data-slot="dialog-content"] .safe-area span.text-text-secondary, [data-slot="dialog-content"] .px-8 .mt-5 .text-right span.text-text-secondary {
   color: var(--dora-color-2) !important;
@@ -535,6 +575,7 @@ main > .flex-1 > .main-container > .right-4 svg {
 [data-slot="dialog-content"] .px-8 .mt-5 form [role="group"] input::placeholder {
   color: var(--dora-color-3);
 }
+
 /* Alerts */
 [aria-label="Notifications alt+T"] .\!text-text-primary {
   --text-4: var(--dora-color-1);
@@ -545,6 +586,7 @@ main > .flex-1 > .main-container > .right-4 svg {
   -webkit-backdrop-filter: blur(4px) !important;
   border: 1px solid var(--dora-border-1) !important;
 }
+
 /* Tooltips */
 .pop-notice .bg-blue, .flow-entry-anchor .bg-\[\#526fff\] {
    background: var(--dora-color-4) !important;
@@ -558,6 +600,7 @@ main > .flex-1 > .main-container > .right-4 svg {
 .pop-notice .text-\[\#FFDB00\], .flow-entry-anchor .text-\[\#ffdb00\] {
    color: var(--dora-color-8) !important;
 }
+
 /* Share Dialog */
 [data-slot="dialog-content"] .content :is( .title, .mdl-share, .invite-info .button, .des, .share-link-content .link, .share-btns .my-4 > div) {
    color: var(--dora-color-1) !important;
@@ -576,6 +619,7 @@ main > .flex-1 > .main-container > .right-4 svg {
 [data-slot="drawer-content"] button:nth-child(1), [data-slot="drawer-content"] button:nth-child(2) {
    --text-3: var(--dora-color-2);
 }
+
 /* Models Reminder */
 .chat-main-container > .h-fit .bg-fill-light .bg-main\/10 {
   --color-blue: transparent;
@@ -597,4 +641,34 @@ main > .flex-1 > .main-container > .right-4 svg {
   background: none !important;
   -webkit-animation: none !important;
   animation: none !important;
-  }
+}
+
+/* Notification Tab */
+div.notification-panel {
+    background: var(--dora-bg-solid-1) !important;
+    --dark-fg: var(--dora-bg-solid-1);
+    --text-4: var(--dora-color-1);
+}
+/* Notification Tab Header */
+div.notification-panel :is(notification-panel__close, .notification-panel__title, .notification-panel__more) {
+    color: var(--dora-color-1) !important;
+}
+/* Notification Tab list */
+div.notification-panel .notification-panel__tablist .notification-tab[data-state="active"] {
+    color: var(--dora-color-1) !important;
+    --text-4: var(--dora-color-1);
+}
+div.notification-panel .notification-panel__tablist .notification-tab[data-state="inactive"] {
+    color: var(--dora-color-2) !important;
+    --text-3: var(--dora-color-2);
+}
+/* Actual Notifications */
+div.notification-panel .notification-panel__tabs .notification-panel__feed :is(.notification-item__title, .notification-item__preview) {
+    color: var(--dora-color-1) !important;
+    --text-4: var(--dora-color-1);
+}
+/*notification meta data and reply button */
+div.notification-panel .notification-panel__tabs .notification-panel__feed :is(.notification-item__meta, .notification-item__reply) {
+    color: var(--dora-color-2) !important;
+    --text-3: var(--dora-color-2);
+}
