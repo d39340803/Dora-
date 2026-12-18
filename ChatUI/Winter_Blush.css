@@ -356,6 +356,12 @@ div[style*="--reka-popper-"], [data-slot="popover-content"].bg-popover, div[data
    color: var(--dora-color-1) !important;
    margin:5px;
 }
+[data-slot="popover-content"] .export-toolbox-content >button.chat-export-entry {
+   background: var(--dora-bg-gradient-1) !important;
+   border-radius: 10px !important;
+   color: var(--dora-color-1) !important;
+   margin:5px;
+}
 [data-slot="popover-content"] .export-toolbox-content >button.chat-export-entry .entry-meta {
     color: var(--dora-color-2) !important;
 }
