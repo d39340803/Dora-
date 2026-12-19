@@ -68,8 +68,8 @@ span.icon.iconfont.icon-back1 {
 
 .p-1.bg-fill-default\/60.rounded-full.backdrop-blur-\[10px\]{
   background: var(--dora-bg-solid-2) !important;
-  backdrop-filter: blur(4px) !important;
-  -webkit-backdrop-filter: blur(4px) !important;
+  backdrop-filter: blur(0px) !important;
+  -webkit-backdrop-filter: blur(0px) !important;
   color: var(--dora-color-1) !important;
   border: 1px solid var(--dora-border-1) !important;
 }
