@@ -68,8 +68,8 @@ span.icon.iconfont.icon-back1 {
 
 .p-1.bg-fill-default\/60.rounded-full.backdrop-blur-\[10px\]{
   background: var(--dora-bg-solid-2) !important;
-  backdrop-filter: blur(0px) !important;
-  -webkit-backdrop-filter: blur(0px) !important;
+  backdrop-filter: blur(4px) !important;
+  -webkit-backdrop-filter: blur(4px) !important;
   color: var(--dora-color-1) !important;
   border: 1px solid var(--dora-border-1) !important;
 }
@@ -479,7 +479,7 @@ main > .flex-1 > .main-container > .right-4 svg {
     --text-3: var(--dora-color-2);
 }
 
-.right-part .bg-fill-default .review-surface__scroll article > .gap-1 :is(.max-w-full > button, .shrink-0) {
+.right-part .bg-fill-default .review-surface__scroll article > .gap-1 :is(.max-w-full > button, .shrink-0, button) {
     --text-4: var(--dora-color-2);
     --text-3: var(--dora-color-2);
     color: var(--dora-color-2) !important;
@@ -652,4 +652,142 @@ div.notification-panel .notification-panel__tabs .notification-panel__feed :is(.
 div.notification-panel .notification-panel__tabs .notification-panel__feed :is(.notification-item__meta, .notification-item__reply) {
     color: var(--dora-color-2) !important;
     --text-3: var(--dora-color-2);
+}
+
+[data-slot="drawer-content"] > .h-5 .rounded-full {
+    background: var(--dora-color-4) !important;
+    --text-3: var(--dora-color-4);
+}
+[data-slot="drawer-content"] > header .leading-6 {
+    color: var(--dora-color-1) !important;
+}
+
+[data-slot="drawer-content"] > header > .shrink-0 :is(.gap-1, .gap-1 svg) {
+    color: var(--dora-color-2) !important;
+    --text-4: var(--dora-color-2);
+}
+
+[data-slot="drawer-content"] > header > .shrink-0 .bg-text-secondary\/60 {
+    background: var(--dora-bg-solid-6) !important;
+    --text-3: var(--dora-bg-solid-6);
+}
+
+[data-slot="drawer-content"] .comment-sheet__list .gap-5 article .break-words {
+    color: var(--dora-color-1) !important;
+}
+
+[data-slot="drawer-content"] .comment-sheet__list .gap-5 article .break-words .text-text-secondary{
+    color: var(--dora-color-2) !important;
+    --text-3: var(--dora-color-2);
+}
+
+[data-slot="drawer-content"] .comment-sheet__list .gap-5  .gap-1 :is(.max-w-full > button, .shrink-0, button) {
+    --text-4: var(--dora-color-2);
+    --text-3: var(--dora-color-2);
+    color: var(--dora-color-2) !important;
+}
+[data-slot="drawer-content"] .comment-sheet__list .gap-5 button[aria-label="Delete comment"] svg path {
+    stroke: var(--dora-color-2) !important;
+    fill: var(--dora-color-2) !important;
+}
+
+[data-slot="drawer-content"] > .review-composer {
+    --review-surface: var(--dora-bg-solid-1);
+    background: var(--dora-bg-solid-1) !important;
+}
+
+[data-slot="drawer-content"] > .review-composer .review-field {
+     --text-3: var(--dora-border-1);
+     --text-4: var(--dora-color-1);
+     border-color: var(--dora-border-1) !important;
+     color: var(--dora-color-1) !important;
+}
+[data-slot="drawer-content"] > .review-composer .review-field textarea::placeholder {
+     color: var(--dora-color-3) !important;
+}
+
+[data-slot="drawer-content"] > .review-composer .shrink-0 > .rounded-full {
+    border-color: var(--dora-border-1) !important;
+    --text-3: var(--dora-border-1);
+}
+
+[data-slot="drawer-content"] > .review-composer .shrink-0 > .h-8 button svg{
+     --text-3: var(--dora-color-2);
+     --text-4: var(--dora-color-2);
+     color: var(--dora-color-2) !important;
+}
+
+[data-slot="drawer-content"] > .review-composer .shrink-0 [data-orientation="vertical"]{
+     --text-3: var(--dora-bg-solid-6);
+     background: var(--dora-bg-solid-6) !important;
+}
+
+[data-slot="drawer-content"] > .review-composer .shrink-0 [aria-label="Post"]  {
+    background: var(--dora-bg-solid-7) !important;
+    color: var(--dora-color-5) !important;
+}
+
+[data-slot="dialog-content"] .export-title {
+    color: var(--dora-color-1) !important;
+    --text-4: var(--dora-color-1);
+}
+[data-slot="dialog-content"] .export-tabs button {
+    color: var(--dora-color-2) !important;
+}
+[data-slot="dialog-content"] .export-tabs button.active {
+    color: var(--dora-color-1) !important;
+}
+
+[data-slot="dialog-content"] .export-section {
+    background: var(--dora-bg-solid-4) !important;
+}
+[data-slot="dialog-content"] .export-section .plan-description {
+    color: var(--dora-color-2) !important;
+}
+[data-slot="dialog-content"] .export-section .plan-heading .remaining {
+    color: var(--dora-color-1) !important;
+}
+[data-slot="dialog-content"] .export-section > h3 {
+    color: var(--dora-color-1) !important;
+}
+[data-slot="dialog-content"] .export-section > [role="group"] > button[aria-pressed="false"] {
+    color: var(--dora-color-1) !important;
+    background: var(--dora-bg-solid-5) !important;
+}
+[data-slot="dialog-content"] .export-section > .range-fields button {
+    background: var(--dora-bg-solid-5) !important;
+}
+[data-slot="dialog-content"] .export-section > .range-fields span:first-child {
+    color: var(--dora-color-2) !important;
+}
+[data-slot="dialog-content"] .export-section > .range-fields span:last-child {
+    color: var(--dora-color-1) !important;
+}
+
+[data-slot="dialog-content"] .export-form-scroll .timestamp-option {
+    color: var(--dora-color-1) !important;
+}
+[data-slot="dialog-content"] .export-form .export-button {
+    --color-white: var(--dora-color-4);
+    background: var(--dora-bg-solid-1) !important;
+    border: 1px solid var(--dora-color-2) !important;
+    color: var(--dora-color-4) !important;
+}
+
+[data-slot="dialog-content"] .export-task {
+    background: var(--dora-bg-solid-4) !important;
+}
+
+[data-slot="dialog-content"] .export-task .task-summary strong {
+    color: var(--dora-color-1) !important;
+}
+[data-slot="dialog-content"] .export-task :is(.task-summary span, .task-bottom span) {
+    color: var(--dora-color-2) !important;
+}
+
+[data-slot="dialog-content"] .export-task .task-action {
+    --color-white: var(--dora-color-4);
+    background: var(--dora-bg-solid-1) !important;
+    border: 1px solid var(--dora-color-2) !important;
+    color: var(--dora-color-4) !important;
 }
