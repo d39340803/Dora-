@@ -1,21 +1,28 @@
+/* Registers an animatable CSS variable for smooth radius pulsing */
+@property --dora-pulse-radius {
+    syntax: '<percentage>';
+    inherits: false;
+    initial-value: 30%;
+}
+
 #p p:nth-child(1)::before {
-    content:"Christmas, Cookies & Unlimited Drama";
-    display:block ;
+    content: "Christmas, Cookies & Unlimited Drama";
+    display: block;
     color: var(--dora-color-2);
-    width:100%;
-    text-align: center; 
-    font-family: 'Cormorant Garamond', serif; 
-    font-size: 34px; 
-    margin: 8px 0; 
+    width: 100%;
+    text-align: center;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 34px;
+    margin: 8px 0;
     font-weight: 700;
     letter-spacing: 1px;
 }
 
 #p p:nth-child(8)::after {
-    content:'';
+    content: '';
     background: url('https://cdn.jsdelivr.net/gh/d39340803/Dora-@main/Assets/Koharu-Nanase/4.webp') no-repeat center;
     background-size: cover;
-    position: relative ;
+    position: relative;
     display: block;
     width: 100%;
     aspect-ratio: 1 / 1;
@@ -23,10 +30,10 @@
     border-radius: 20px;
 }
 #p p:nth-child(9)::after {
-    content:'';
+    content: '';
     background: url('https://cdn.jsdelivr.net/gh/d39340803/Dora-@main/Assets/Koharu-Nanase/5.webp') no-repeat center;
     background-size: cover;
-    position: relative ;
+    position: relative;
     display: block;
     width: 100%;
     aspect-ratio: 1 / 1;
@@ -34,10 +41,10 @@
     border-radius: 20px;
 }
 #p p:nth-child(14)::after {
-    content:'';
+    content: '';
     background: url('https://cdn.jsdelivr.net/gh/d39340803/Dora-@main/Assets/Koharu-Nanase/10.webp') no-repeat center;
     background-size: cover;
-    position: relative ;
+    position: relative;
     display: block;
     width: 100%;
     aspect-ratio: 1 / 1;
@@ -45,10 +52,10 @@
     border-radius: 20px;
 }
 #p p:nth-child(16)::after {
-    content:'';
+    content: '';
     background: url('https://cdn.jsdelivr.net/gh/d39340803/Dora-@main/Assets/Koharu-Nanase/7.webp') no-repeat center;
     background-size: cover;
-    position: relative ;
+    position: relative;
     display: block;
     width: 100%;
     aspect-ratio: 1 / 1;
@@ -56,10 +63,10 @@
     border-radius: 20px;
 }
 #p p:nth-child(22)::after {
-    content:'';
+    content: '';
     background: url('https://cdn.jsdelivr.net/gh/d39340803/Dora-@main/Assets/Koharu-Nanase/8.webp') no-repeat center;
     background-size: cover;
-    position: relative ;
+    position: relative;
     display: block;
     width: 100%;
     aspect-ratio: 1 / 1;
@@ -67,10 +74,10 @@
     border-radius: 20px;
 }
 #p p:nth-child(29)::after {
-    content:'';
+    content: '';
     background: url('https://cdn.jsdelivr.net/gh/d39340803/Dora-@main/Assets/Koharu-Nanase/9.webp') no-repeat center;
     background-size: cover;
-    position: relative ;
+    position: relative;
     display: block;
     width: 100%;
     aspect-ratio: 1 / 1;
@@ -79,23 +86,17 @@
 }
 
 #c {
-    background: var(--dora-bg-gradient-1);
-    background-size: 200% 200%;
-    animation: gradientShift 8s ease infinite;
+    background: radial-gradient(circle at 50% 50%,#AE0D21 0%,#5E0E1B var(--dora-pulse-radius),#240A12 100%);
+    animation: gradientPulse 6s ease-in-out infinite;
     box-shadow: 0 8px 20px rgba(174, 13, 33, 0.35), 0 0 15px rgba(255, 220, 225, 0.45), 0 0 30px rgba(204, 97, 103, 0.28), 0 0 50px rgba(174, 13, 33, 0.22);
 }
 
-@keyframes gradientShift {
-    0% {
-        background-position: 0% 0%;
+@keyframes gradientPulse {
+    0%, 100% {
+        --dora-pulse-radius: 25%;
     }
-
     50% {
-        background-position: 100% 100%;
-    }
-
-    100% {
-        background-position: 0% 0%;
+        --dora-pulse-radius: 75%;
     }
 }
 
