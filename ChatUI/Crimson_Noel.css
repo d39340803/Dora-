@@ -19,6 +19,7 @@
   --dora-bg-solid-6: rgba(252, 245, 245, 0.6);
   --dora-bg-solid-7: #FCF5F5;
 
+  --pulse-radius: 30%;
   --dora-bg-gradient-1: radial-gradient(circle at 50% 50%,#AE0D21 0%,#5E0E1B var(--pulse-radius),#240A12 100%);
 
   --dora-border-1: rgba(252, 245, 245, 0.3);
